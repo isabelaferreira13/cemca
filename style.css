@@ -1,0 +1,29 @@
+html, body {
+  margin: 5%;
+  padding: 0;
+  background-image:url(photo-1517384084767-6bc118943770.avif);
+  background-size:100%;
+}
+h1{ text-align: center;
+  background-image:url(natação.jpg);
+  background-size:50%;
+  
+}
+canvas {
+  display: block;
+}
+img{
+  width:50%;
+  border-radius:20%;
+}
+img:hover{
+  width:80%;
+}
+a:hover{
+  color:black;
+  font-size:25px;
+  border:solid;
+  background-image:url(natação.jpg);
+  
+}
+
